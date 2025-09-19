@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Project</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-page">
+    <header>
+        <a href="index.html">
+            <img src="imagenes/ryparis-logo.png" alt="ryparis-logo" class="logo">
+        </a>
+        <nav>
+            <button class="hamburger-btn">☰</button>
+            <ul class="menu-list">
+                <li><a href="burger.html">Home</a></li>
+                <li><a href="recipe.html">Recipe</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-image-container">
+        <img src="imagenes/hero-image.jpg" class="main-hero-image">
+        <div class="hero-text">
+            <h2>START THE WEEK OFF RIGHT</h2>
+        </div>
+        </div>
+    </main>
+
+    <h2><strong>Everyday Categories</strong></h2>
+
+    <p>Everyday Food has developed recipes with the home cook in mind. These delicius dishes featured on "RY Paris" call for simple ingredients that you already have in your pantry or can easily find at local grocery stores and farmers' markets.</p>
+     
+    <main>
+
+        <section class="image-gallery">
+            <div class="gallery-item">
+            <img src="imagenes/breakfast-ideas.jpg" alt="breakfast-ideas">
+            <h2>Breakfast Most Important Meal</h2>
+        </div>
+
+         <div class="gallery-item"> 
+            <img src="imagenes/vegetarian-ideas.jpg" alt="vegetarian-ideas">
+            <h2>Vegetarian Lunch Ideas</h2>
+        </div>
+
+         <div class="gallery-item">
+            <img src="imagenes/cold-Weather.jpg" alt="cold-Weather">
+            <h2>Cold-Weather Weeknight Dinners</h2>
+        </div>
+     </div>
+    </section>
+
+    <section class="gray-background-section">
+        <div class="gray-background-content">
+            <h2>Healthy Recipes of the Week</h2>
+            <p>This weeks top award winners to critically-acclaimed recipe gems, check out these original recipes from home cook and professional chefs around the country.</p>
+        </div>
+        
+        <div class="image-gallery four-columns">
+            <div class="gallery-item">
+                <img src="imagenes/fajita-peppers.jpeg" alt="Fajita-Stuffed Peppers">
+                <h2>Fajita-Stuffed Peppers</h2>
+            </div>
+            <div class="gallery-item">
+                <img src="imagenes/muffins.jpeg" alt="Breakfast Muffins">
+                <h2>Ree's Breakfast Muffins</h2>
+            </div>
+            <div class="gallery-item">
+                <img src="imagenes/eggplant-parmesan.jpg" alt="Eggplant Parmesan">
+                <h2>Eggplant Parmesan</h2>
+            </div>
+            <div class="gallery-item">
+                <img src="imagenes/teriyaki.jpeg" alt="Teriyaki Chicken Thighs">
+                <h2>Teriyaki Chicken Thighs</h2>
+            </div>
+        </div>
+    </section>
+
+    <h2><strong>Where to Eat</strong></h2>
+    <p>This is not the aspirational fluff of instagram wall neon; it's fact. Recent survey have shown that a majority of travelers consider food first when planning a trip, even ahead of where they sleep. Add to this that people are also traveling more than ever before - earthlings logged a record-breaking 1.4 billion international trips last year - and it's safe to say that the hunger for new culinary experiences is more ravenous than ever.</p>
+
+    <p>While the endlessly alluring bistros of Paris, izakayas of Tokyo, shawarma stands of Tel Aviv, and tasting menus of Mexico City will always top many people's list of cravings, we're continually on the lookout for something new to fill our bellies, our passport, and our feeds</p>
+
+        <div class="image-gallery three-columns-bottom">
+            <div class="gallery-item">
+                <img src="imagenes/hamburguesa.jpeg" alt="Best Sandwiches in America">
+                <h2>Best Sandwiches in America</h2>
+            </div>
+            <div class="gallery-item">
+                <img src="imagenes/pizzaV.jpeg" alt="50 States of Pizza Slices">
+                <h2>50 States of Pizza Slices</h2>
+            </div>
+            <div class="gallery-item">
+                <img src="imagenes/ensalada.jpeg" alt="City Guides">
+                <h2>City Guides</h2>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <div class="footer-content">
+        <p class="copyright-text">© 2020 RY PARIS</p>
+        <ul class="footer-links">
+            <li><a href="#">Site Map</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Advertise</a></li>
+            <li><a href="#">Help</a></li>
+        </ul>
+    </div>
+</footer>
+
+    </main>
+    <script>
+        const hamburgerBtn = document.querySelector('.hamburger-btn');
+        const menuList = document.querySelector('.menu-list');
+
+        hamburgerBtn.addEventListener('click', () => {
+            menuList.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

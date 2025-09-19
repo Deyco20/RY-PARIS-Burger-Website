@@ -1,0 +1,558 @@
+/* Estilos del encabezado (header) */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #f6b553;
+  min-height: 60px;
+}
+
+/* Estilos para el logo */
+.logo {
+  height: 50px;
+}
+
+/* ------------------------------------- */
+
+/* Estilos de la barra de navegación para escritorio */
+.hamburger-btn {
+  display: none; /* Oculta el botón de hamburguesa por defecto */
+}
+
+.menu-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* Muestra el menú en línea */
+}
+
+.menu-list li {
+  margin-left: 15px;
+}
+
+.menu-list a {
+  color: #333;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.menu-list a:hover {
+  background-color: #575757;
+}
+
+.main-hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2em;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para mejorar la legibilidad */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+h2 {
+    padding-left: 70px; /* Crea una separación de 20px del lado izquierdo */
+}
+
+p {
+    padding-left: 70px; /* Crea una separación de 20px del lado izquierdo */
+    padding-right: 70px; /* Crea una separación de 20px del lado derecho */
+    text-align: justify; /* Justifica el texto para una mejor apariencia */
+}
+
+/* ------------------------------------- */
+
+/* Estilos responsivos para pantallas pequeñas */
+@media (max-width: 768px) {
+  /* Oculta el menú normal y el logo y muestra el botón de hamburguesa*/
+  .logo {
+    display: none;
+  }
+
+  .main-hero-image {
+    margin-top: 10px;
+  }
+
+  .hamburger-btn {
+    display: block; /* Muestra el botón */
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 101; /* Asegura que el botón esté por encima del menú */
+  }
+
+  /* Estilos para el menú en móviles (oculto por defecto) */
+  .menu-list {
+    display: flex; /* Oculta el menú */
+    flex-direction: column;
+    position: fixed;
+    top: 0; 
+    right: 0;
+    height: 100vh;
+    width: 70%;
+    background-color: white;
+    padding-top: 60px;
+    transform: translateX(100%);
+    transition: 0.3s;
+    list-style: none;
+    z-index: 100;
+  }
+  
+  .menu-list li {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  /* Estilo cuando el menú está activo (con la clase 'active') */
+  .menu-list.active {
+    transform: translateX(0);
+  }
+}
+
+/* Estilos para el contenedor principal */
+.image-gallery {
+    display: flex;
+    justify-content: space-around; /* Distribuye el espacio entre las imágenes */
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan si no hay suficiente espacio */
+    margin-top: 50px; /* Agrega un poco de espacio sobre la galería */
+}
+
+/* Estilos para cada grupo de imagen y texto */
+.gallery-item {
+    width: 30%; /* Cada elemento ocupará el 30% del ancho del contenedor */
+    text-align: center; /* Centra el texto debajo de la imagen */
+    margin-bottom: 30px; /* Separación entre filas en pantallas más pequeñas */
+}
+
+/* Estilos para las imágenes dentro del grupo */
+.gallery-item img {
+    width: 100%; /* La imagen llenará el ancho de su contenedor (.gallery-item) */
+    height: 200px;
+    object-fit: cover; /* Recorta la imagen sin distorsionarla */
+    border-radius: 5px; /* Bordes redondeados para un mejor look */
+    display: block;
+}
+
+/* Estilos para el texto */
+.gallery-item h2 {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ------------------------------------- */
+
+/* Estilos para que se vean bien en pantallas pequeñas (responsivo) */
+@media (max-width: 768px) {
+    .image-gallery {
+        flex-direction: column; /* Apila las imágenes verticalmente en móviles */
+        align-items: center; /* Centra la columna */
+    }
+
+    .gallery-item {
+        width: 90%; /* Hace que cada imagen ocupe casi todo el ancho */
+        margin-bottom: 20px;
+    }
+}
+
+/* Estilos para el contenedor de la sección gris */
+.gray-background-section {
+    background-color: #f5f5f5; /* Un gris claro para el fondo */
+    padding: 50px 0; /* Espacio arriba y abajo para separar el contenido */
+}
+
+/* Estilos para el texto dentro de la sección gris */
+.gray-background-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto; /* Centra el texto en la página */
+    padding: 0 20px; /* Separación de los bordes laterales */
+}
+
+.gray-background-content h2 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.gray-background-content p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Ajustes para la nueva galería de 4 imágenes */
+.image-gallery.four-columns .gallery-item {
+    width: 22%; /* Reduce el ancho para que quepan 4 imágenes */
+}
+
+/* Estilos para la galería en móviles */
+@media (max-width: 768px) {
+    /* Tu código existente para apilar las imágenes verticalmente aquí */
+    .image-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-item {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
+
+/* Estilos para la nueva sección "Where to Eat" */
+.where-to-eat-section {
+    padding: 50px 0; /* Espacio arriba y abajo */
+    /* background-color: white; */ /* El fondo será blanco por defecto si no lo especificas */
+}
+
+.where-to-eat-content {
+    max-width: 900px; /* Ancho máximo para el texto */
+    margin: 0 auto; /* Centra el bloque de texto */
+    padding: 0 20px; /* Espacio a los lados */
+    margin-bottom: 40px; /* Espacio entre el texto y las imágenes */
+}
+
+.where-to-eat-content h1 {
+    font-size: 2.5em; /* Tamaño del título */
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: left; /* Alinea el título a la izquierda */
+}
+
+.where-to-eat-content p {
+    font-size: 1.1em;
+    line-height: 1.6; /* Espaciado entre líneas */
+    margin-bottom: 20px;
+    color: #333;
+    text-align: left; /* Alinea los párrafos a la izquierda */
+}
+
+/* Estilos para la galería de 3 columnas de la parte inferior */
+.image-gallery.three-columns-bottom {
+    justify-content: center; /* Centra las 3 imágenes si hay espacio extra */
+    gap: 30px; /* Espacio entre las columnas */
+    padding: 0 20px; /* Padding a los lados de la galería */
+}
+
+.image-gallery.three-columns-bottom .gallery-item {
+    width: 30%; /* Cada imagen ocupará un 30% del ancho, permitiendo espacio entre ellas */
+}
+
+/* ------------------------------------- */
+
+/* Estilos responsivos (Ajusta la nueva galería para móviles) */
+@media (max-width: 768px) {
+    /* ... (Tus estilos existentes para el menú de hamburguesa y otras secciones) ... */
+}
+
+    .image-gallery.three-columns-bottom {
+        display: flex;
+        gap: 20px; /* Espacio entre las imágenes apiladas */
+        padding: 0 20px;
+        justify-content: center;
+    }
+
+    .image-gallery.three-columns-bottom .gallery-item {
+        width: 30%; /* Las imágenes ocupan casi todo el ancho */
+    }
+
+    /* Estilos para el footer */
+footer {
+    background-color: #f6b553; /* El color naranja de tu ejemplo */
+    padding: 20px;
+    margin-top: 50px; /* Agrega un espacio entre el contenido de la página y el footer */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between; /* Alinea los elementos en los extremos opuestos */
+    align-items: center; /* Centra los elementos verticalmente */
+    max-width: 1200px; /* Limita el ancho del contenido para que no se estire demasiado */
+    margin: 0 auto; /* Centra el contenido del footer en la página */
+}
+
+/* Estilos para el texto de copyright */
+.copyright-text {
+    font-size: 1em;
+    color: #333; /* Un color oscuro para el texto */
+}
+
+/* Estilos para la lista de enlaces */
+.footer-links {
+    list-style-type: none; /* Elimina las viñetas */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Muestra los enlaces en línea */
+    gap: 20px; /* Espacio entre los enlaces */
+}
+
+.footer-links li a {
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    color: #333;
+}
+
+.recipes-page .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #f6b553;
+  min-height: 60px;
+} 
+
+/* Estilos para el nuevo contenedor principal de la página de recetas */
+.recipes-hero-container {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Estilos para el texto de la hamburguesa */
+.recipes-hero-container .hero-text {
+    position: absolute;
+    top: 65%; /* Posiciona el texto más abajo */
+    left: 10%; /* Posiciona el texto más a la izquierda */
+    transform: translate(0, -50%); /* Ajusta solo la posición vertical */
+    color: white;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Estilos para el contenedor exterior de fondo completo */
+.full-width-bg {
+    background-color: #D4CFCF; /* El color de fondo gris */
+    padding: 20px 0; /* Un poco de espacio vertical */
+}
+
+/* Estilos para la sección de información */
+.recipe-info-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 800px;
+    margin: 30px auto;
+    border-radius: 5px;
+}
+
+.info-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-item {
+    text-align: left; /* Esto es correcto */
+    flex: 1 1 30%; /* <--- Establece que el elemento ocupe un 30% del espacio */
+    margin: 0 10px; /* Agrega un poco de espacio entre cada ítem */
+}
+
+.info-item p {
+    font-size: 1.1em;
+    margin: 0;
+    text-align: left;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .recipes-hero-container .hero-text {
+        font-size: 1.5em;
+        top: 60%;
+    }
+}
+
+/* Estilos para la nueva sección de detalles */
+.recipe-details-section {
+    background-color: #fff; /* Fondo blanco */
+    padding: 50px 0; /* Espacio arriba y abajo */
+    text-align: center; /* Centra todo el contenido */
+}
+
+.recipe-details-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Estilos para el título principal */
+.recipe-details-section h1 {
+    font-size: 3em;
+    font-weight: 800; /* Hace el texto más grueso y audaz */
+    margin-bottom: 10px;
+    letter-spacing: 2px; /* Espaciado entre letras */
+}
+
+/* Estilos para las estrellas y las reseñas */
+.rating {
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.rating .stars {
+    color: #a04732; /* Color de las estrellas */
+    font-size: 1.5em;
+    letter-spacing: 3px;
+    margin-right: 5px;
+}
+
+.rating .reviews {
+    font-size: 1em;
+    color: #666;
+}
+
+/* Estilos para los botones */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Espacio entre los botones */
+}
+
+.save-button {
+    background-color: #a04732; /* El color del botón "Save Recipe" */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.print-button {
+    background-color: transparent;
+    border: 2px solid #a04732;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.print-button img {
+    height: 20px;
+}
+
+/* Estilos para la nueva sección de cita centrada */
+.centered-quote-section {
+    background-color: #D4CFCF; /* Un gris claro para el fondo */
+    max-width: 700px; /* Limita el ancho del contenedor */
+    margin: 50px auto; /* Centra el contenedor horizontalmente y le da espacio arriba */
+    padding: 30px; /* Espacio entre el texto y el borde del contenedor */
+    border-radius: 5px;
+    text-align: center;
+}
+
+.centered-quote-section p {
+    font-size: 1.1em;
+    font-weight: bold; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Estilos para la sección de instrucciones */
+.recipe-instructions {
+    padding: 50px 20px; /* Espacio alrededor del contenido */
+    background-color: white; /* Asegura el fondo blanco */
+}
+
+.instructions-container {
+    display: flex; /* La clave para crear las dos columnas */
+    gap: 40px; /* Espacio entre las columnas */
+    max-width: 1000px;
+    margin: 0 auto; /* Centra las columnas */
+}
+
+.ingredients-column, .directions-column {
+    flex: 1; /* Hace que ambas columnas tengan el mismo ancho */
+}
+
+.ingredients-column h2, .directions-column h2 {
+    font-size: 2em;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.ingredients-column h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style-position: inside; /* Coloca los puntos y números dentro de la caja del texto */
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* ------------------------------------- */
+
+/* Estilos responsivos para que se vean bien en pantallas pequeñas */
+@media (max-width: 768px) {
+    .instructions-container {
+        flex-direction: column; /* Apila las columnas una encima de la otra */
+        gap: 20px;
+    }
+}
+
+ /* Estilos para el footer */
+footer {
+    background-color: #f6b553; /* El color naranja de tu ejemplo */
+    padding: 20px;
+    margin-top: 50px; /* Agrega un espacio entre el contenido de la página y el footer */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between; /* Alinea los elementos en los extremos opuestos */
+    align-items: center; /* Centra los elementos verticalmente */
+    max-width: 1200px; /* Limita el ancho del contenido para que no se estire demasiado */
+    margin: 0 auto; /* Centra el contenido del footer en la página */
+}
+
+/* Estilos para el texto de copyright */
+.copyright-text {
+    font-size: 1em;
+    color: #333; /* Un color oscuro para el texto */
+}
+
+/* Estilos para la lista de enlaces */
+.footer-links {
+    list-style-type: none; /* Elimina las viñetas */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Muestra los enlaces en línea */
+    gap: 20px; /* Espacio entre los enlaces */
+}
+
+.footer-links li a {
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    color: #333;
+}
